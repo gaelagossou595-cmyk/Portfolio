@@ -18,10 +18,6 @@ body {
   background-color: var(--fond);
 }
 
-h1{
-  color: blue;
-}
-
 .projet {
   border: #C2C2C2 solid 2px;
   border-radius: 10px;
@@ -38,16 +34,21 @@ h1{
 
 header {
   background-color: var(--principal);
-  padding: 20px;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 nav a {
-  color: #fcfcfc;
+  color: #FFFFFF;
   text-decoration: none;
+  font-weight: bold;
+  
 }
 nav li{
   
-  display:inline block ;
+  display:inline-block ;
   margin-right:20px;
 
 }
@@ -58,6 +59,8 @@ img {
 }
 header h1 {
 color: #FFFFFF;
+text-align: center;
+font-size: 30px;
 
 }
 footer {
@@ -66,15 +69,68 @@ footer {
   padding: 20px;
   text-align: center;
 }
-header h1 {
-  color: #FFFFFF;
-  text-align: center;
-}
+
 header ul {
   list-style-type: none;
   display: flex;
-  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
 }
 main{
   padding: 20px;
+}
+.formation ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+.presentation {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 30px 0;
+}
+.presentation img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+.liste-projet {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+.project {
+  border: 2px solid #C2C2C2;
+  border-radius: 10px;
+  padding: 20px;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    padding: 20px;
+    flex: 1;
+}
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .presentation {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .liste-projets {
+        grid-template-columns: 1fr;
+    }
+
+    img {
+        max-width: 100%;
+    }
 }
