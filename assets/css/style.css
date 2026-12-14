@@ -360,3 +360,9 @@ main h3,
 .navbar {
     background-color: #1b3a6b !important;
 }
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 25px;
+}
