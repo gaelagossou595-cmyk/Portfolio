@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +8,9 @@
 </head>
 <body> 
      <header>
+         
         <h1> Portfolio</h1>
+         <!--
         <nav> 
             <ul>
         <li><a href="index.html">Accueil</a></li>
@@ -18,10 +20,78 @@
 
 
         </nav>
+          -->
+        
+        <nav class="navbar md:navbar-expand bg-1 fg-2">
+ <div class="container-fluid d-flex align-items-center">
+    <a class="navbar-brand" href="index.html">Mon Portfolio</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+       <ul class="navbar-nav ms-auto gap-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="projects.html">Projets</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
     </header>
   <main>
     <h1>Ma liste de projet</h1>
     <p>Voici quelques projets réalisés dans le cadre de ma formation et de mon apprentissage personnel.</p>
+    <div class="contains-inline my-4">
+  <div class="card-group gap-3">
+  
+    <div class="card h-100 shadow rounded-3">
+    <img src="assets/images/portfolio.png" class="card-img-top object-fit-cover"  style="height: 200px;"
+     alt="Mon portfolio"> 
+    <div class="card-body">
+      <h4 class="card-title fw-bold mb-3">Mon portfolio</h4>
+      <p class="card-text">Création d'un site web personnel en HTML et CSS pour présenter mon parcours, mes compétences et mes réalisations.</p>
+      
+    </div>
+  </div>
+  
+    <div class="card h-100 shadow rounded-3">
+    <img src="assets/images/morpion.png" class="card-img-top object-fit-cover"  style="height: 200px;"
+     alt="Jeu morpion">
+    
+    <div class="card-body">
+      <h4 class="card-title fw-bold mb-3">Jeu morpion</h4>
+      <p class="card-text">Realisation d'un jeu morpion en programation c.</p>
+    
+    </div>
+  </div>
+  <div class="card h-100 shadow rounded-3">
+    
+    <img src="assets/images/linux_docker.png" class="card-img-top object-fit-cover"  style="height: 200px;"
+         alt="Environnement Linux et Docker">
+    
+    <div class="card-body">
+      <h4 class="card-title fw-bold mb-3">Environnement Linux et Docker</h4>
+      <p class="card-text">Découverte de Linux et de Docker pour comprendre
+  le fonctionnement des environnements de développement
+  et la conteneurisation.</p>
+      
+    </div>
+  </div>
+  </div>
+</div>
+     <!--
     <section class="liste-projet">
         <article class="project">
             <h3>Projet 1: Mon portfolio</h3>
@@ -36,6 +106,7 @@
             <p>Découverte de Linux et de la virtualisation avec Docker pour comprendre le fonctionnement des environnements de développement.</p>
         </article>
     </section>
+    -->
   </main>
     <footer>
     <p>&copy;  2026 Gaël – Mon Portfolio. Tous droits réservés.</p>
