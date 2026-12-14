@@ -34,12 +34,10 @@ body {
 
 header {
   background-color: var(--principal);
-  padding: 20px 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+  padding: 0;
+  display: block;
 }
-
+/*
 nav a {
   color: #FFFFFF;
   text-decoration: none;
@@ -56,7 +54,7 @@ nav li{
 img {
   border-radius: 50%;
   border: 2px solid #C2C2C2;
-}
+}*/
 header h1 {
 color: #FFFFFF;
 text-align: center;
@@ -69,13 +67,13 @@ footer {
   padding: 20px;
   text-align: center;
 }
-
+/*
 header ul {
   list-style-type: none;
   display: flex;
   align-items: center;
   gap: 20px;
-}
+}*/
 main{
   padding: 20px;
 }
@@ -132,5 +130,63 @@ main {
 
     img {
         max-width: 100%;
+    }
+}
+
+/* Navigation du portfolio */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.desktop-menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.desktop-menu a,
+.mobile-menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+.mobile-menu summary {
+    cursor: pointer;
+    font-size: 28px;
+    list-style: none;
+}
+
+@media (max-width: 767px) {
+    .desktop-menu {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+        position: relative;
+    }
+
+    .mobile-menu ul {
+        position: absolute;
+        right: 0;
+        top: 100%;
+        background: #1b3a6b;
+        padding: 15px 25px;
+        list-style: none;
+        min-width: 150px;
+        z-index: 1000;
+    }
+
+    .mobile-menu li {
+        margin: 12px 0;
     }
 }
