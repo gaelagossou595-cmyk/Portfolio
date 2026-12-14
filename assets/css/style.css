@@ -357,3 +357,6 @@ main h3,
     }
 }
 
+.navbar {
+    background-color: red !important;
+}
