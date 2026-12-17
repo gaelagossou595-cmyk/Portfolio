@@ -26,7 +26,12 @@ body {
     font-size: 17px;
     line-height: 1.7;
     color: var(--texte);
-    background-color: var(--fond);
+
+    background: linear-gradient(
+        135deg,
+        #f4f8fc,
+        #eaf1fa
+    );
 }
 
 /* =================================
@@ -338,5 +343,128 @@ footer {
     .presentation img {
         max-width: 200px;
         max-height: 200px;
+    }
+}
+
+/* PRESENTATION DE L'ACCUEIL */
+
+.presentation-accueil {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(18, 42, 80, 0.08);
+    margin-top: 35px;
+    margin-bottom: 50px;
+}
+
+/* Photo */
+
+.presentation-accueil img {
+    width: 220px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 8px 25px rgba(18, 42, 80, 0.18);
+}
+
+/* Titre */
+
+.presentation-accueil h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Paragraphes */
+
+.presentation-accueil p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+/* Adaptation téléphone */
+
+@media (max-width: 767px) {
+    .presentation-accueil {
+        padding: 25px 18px;
+        text-align: center;
+    }
+
+    .presentation-accueil img {
+        width: 180px;
+        height: 210px;
+    }
+}
+
+
+/* =================================
+   PARCOURS ACADEMIQUE
+================================= */
+
+.parcours-section {
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+.parcours-section > h2 {
+    font-size: 32px;
+    margin-bottom: 40px !important;
+}
+
+/* Cartes de formation */
+
+.parcours-section .card {
+    border: none;
+    border-top: 5px solid var(--principal);
+    border-radius: 12px;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(18, 42, 80, 0.09);
+    transition: all 0.3s ease;
+}
+
+.parcours-section .card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(18, 42, 80, 0.15);
+}
+
+/* Contenu */
+
+.parcours-section .card-body {
+    padding: 28px;
+}
+
+.parcours-section .card-title {
+    font-size: 25px;
+    line-height: 1.4;
+    margin-bottom: 22px;
+}
+
+/* Listes */
+
+.parcours-section ul {
+    padding-left: 22px;
+    margin-bottom: 0;
+}
+
+.parcours-section li {
+    padding: 5px 0;
+    line-height: 1.6;
+}
+
+/* Téléphone */
+
+@media (max-width: 767px) {
+    .parcours-section > h2 {
+        font-size: 26px;
+    }
+
+    .parcours-section .card-title {
+        font-size: 21px;
+    }
+
+    .parcours-section .card-body {
+        padding: 22px;
     }
 }
